@@ -50,6 +50,7 @@
 - [x] 固定リリース署名鍵（`release.keystore`, `.gitignore` 除外）を生成し、GitHub Secrets（`KEYSTORE_BASE64` / `KEYSTORE_PASSWORD` / `KEY_ALIAS` / `KEY_PASSWORD`）を登録
 - [x] 固定署名鍵で `v1` タグと GitHub Release を再作成し、CI ビルド＆v2/v3 署名検証成功を確認
 - [x] `README.md` にスクリーンショット（`docs/hud.png`）を追加し、使い手向けに簡潔化
+- [x] `README.md` の主な特徴の下にバックエンド別の対応表を追加
 - [ ] 実機で縦横切替・FPS常時表示（0 / `--`）・区切り位置固定・右端グラフ描画を目視確認
 
 ## 成果物
