@@ -42,6 +42,8 @@ Android 向けの軽量なオーバーレイステータスモニタ。ゲーム
 
 - **対応 OS**: Android 8.0（API 26）以上
 - **必須権限**: 他のアプリの上に重ねて表示、通知（Android 13+）
+ - 特別なアプリアクセスや制限付き設定を解除する必要があるかもしれません [Androidヘルプ](https://support.google.com/android/answer/12623953?sjid=15963946185677761692-AP#allowrestrictedsettings)
+ 
 - **任意（全項目を取得するため）**: root（KernelSU / Magisk 等）または Shizuku / Sui
 
 ※ NX809J（RedMagic 11 Pro / Android 17 / KernelSU Next・Zygisk Sui / DroidDeck）で動作確認済み。
