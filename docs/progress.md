@@ -46,7 +46,8 @@
   - 再ビルド（`build/FrameHUD.apk`, 68.5 KB, v2/v3署名検証OK）・実機 `100.112.61.7:5555` へ上書きインストール済み
 - [x] README・CIビルド＆リリース準備（`.gitignore`, `build.sh`, `README.md`, `.github/workflows/build.yml`）
 - [x] `AndroidManifest.xml` の `versionName` を整数バージョン `1` に統一（タグ運用: `v1`, `v2`, ...）
-- [ ] GitHubリポジトリ `FrameHUD`（Public）作成・push・`v1` リリースタグpush
+- [x] GitHubリポジトリ `FrameHUD`（Public）作成・push・`v1` リリースタグpush（https://github.com/realryo1/FrameHUD）
+- [x] 固定リリース署名鍵（`release.keystore`, `.gitignore` 除外）を生成し、GitHub Secrets（`KEYSTORE_BASE64` / `KEYSTORE_PASSWORD` / `KEY_ALIAS` / `KEY_PASSWORD`）を登録
 - [ ] 実機で縦横切替・FPS常時表示（0 / `--`）・区切り位置固定・右端グラフ描画を目視確認
 
 ## 成果物

@@ -53,7 +53,7 @@ jobs:
         run: |
           mkdir -p build
           if [ -n "${KEYSTORE_BASE64}" ]; then
-            echo "${KEYSTORE_BASE64}" | base64 -d > build/release.keystore
+            printf '%s' "${KEYSTORE_BASE64}" | tr -d '\r\n' | base64 -d > build/release.keystore
             {
               echo "KEYSTORE_PATH=${PWD}/build/release.keystore"
               echo "KEYSTORE_PASS=${KEYSTORE_PASSWORD}"
