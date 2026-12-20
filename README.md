@@ -8,6 +8,8 @@ Android 向けの軽量なオーバーレイステータスモニタ。ゲーム
 
 [Releases](https://github.com/realryo1/FrameHUD/releases/latest) から最新の `FrameHUD.apk` をダウンロードしてインストールしてください。
 
+- 特別なアプリアクセスや制限付き設定を解除する必要があるかもしれません [Androidヘルプ](https://support.google.com/android/answer/12623953?sjid=15963946185677761692-AP#allowrestrictedsettings)
+
 ## 主な特徴
 
 - 表示項目のカスタム（個別に ON/OFF 可）
@@ -42,7 +44,7 @@ Android 向けの軽量なオーバーレイステータスモニタ。ゲーム
 
 - **対応 OS**: Android 8.0（API 26）以上
 - **必須権限**: 他のアプリの上に重ねて表示、通知（Android 13+）
- - 特別なアプリアクセスや制限付き設定を解除する必要があるかもしれません [Androidヘルプ](https://support.google.com/android/answer/12623953?sjid=15963946185677761692-AP#allowrestrictedsettings)
+  - 特別なアプリアクセスや制限付き設定を解除する必要があるかもしれません [Androidヘルプ](https://support.google.com/android/answer/12623953?sjid=15963946185677761692-AP#allowrestrictedsettings)
  
 - **任意（全項目を取得するため）**: root（KernelSU / Magisk 等）または Shizuku / Sui
 
