@@ -1,0 +1,18 @@
+# Build outputs
+build/
+*.apk
+*.apk.idsig
+*.keystore
+*.jks
+
+# Local / OS / IDE files
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+.idea/
+.vscode/
+local.properties
+
+# Local scratch files
+tmp/
